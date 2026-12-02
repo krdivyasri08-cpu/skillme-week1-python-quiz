@@ -1,0 +1,10 @@
+What is the capital of India?|Delhi
+Which language are we learning?|Python
+What is 5 + 5?|10
+What is the full form of CPU?|Central Processing Unit
+Which planet is known as the Red Planet?|Mars
+How many days are in a week?|7
+What is 10 * 2?|20
+Which keyword is used to define a function in Python?|def
+What is the extension of a Python file?|.py
+Which company created Python?|Python Software Foundation
